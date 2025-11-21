@@ -1,0 +1,35 @@
+<html> 
+  <body> 
+    <h3>Today Fruits</h3> 
+    <ul id="fruit-list"></ul> 
+    <hr/> 
+    <h3>Today Vegetables</h3> 
+    <ul id="veg-list"></ul> 
+    <script>
+        var fru = ["Apple", "Banana", "Orange", "Mango", "Strawberry"];
+        var veg = ["Carrot", "Broccoli", "Spinach", "Tomato", "Cucumber"];
+
+       
+        var fruList = document.getElementById("fruit-list");
+        var vegList = document.getElementById("veg-list");
+
+        for (var i = 0; i < fru.length; i++) {
+            var li = document.createElement("li");
+            
+            li.innerText = fru[i];
+           
+            fruList.appendChild(li);
+        }
+        for (var j = 0; j < veg.length; j++) {
+            var li = document.createElement("li");
+            li.innerText = veg[j];
+            vegList.appendChild(li);
+
+        };
+
+    </script> 
+  </body> 
+</html> 
+
+
+        
